@@ -4,6 +4,7 @@
 ![licence](https://img.shields.io/badge/licence-Apache--2.0-blue)
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-informational)
 ![status](https://img.shields.io/badge/status-prototype%20(not%20deployed)-orange)
+[![demo](https://img.shields.io/badge/demo-example%20data-2a78d6)](https://kuidsh.github.io/scf-analytics/demo/)
 
 **Privacy-first web and API analytics for Stellar ecosystem projects, run as one shared, multi-tenant service by the Stellar Community Fund (SCF).**
 
@@ -11,7 +12,7 @@ This repository is a working prototype and the proposal for the SCF RFP Track re
 *"Web and API Analytics for Stellar Ecosystem Projects"*
 ([handbook](https://stellar.gitbook.io/scf-handbook/scf-awards/build-award/rfp-track#current-open-rfps)).
 
-> **Status: prototype, not deployed.** 18 automated tests pass. Nothing runs in the cloud, no money is spent, and the repository touches no mainnet, wallets or keys. All numbers in the demo dashboard are generated example data. The honest, requirement-by-requirement status is in [docs/RFP-COVERAGE.md](docs/RFP-COVERAGE.md).
+> **Status: prototype, not deployed.** 18 automated tests pass. Nothing runs in the cloud, no money is spent, and the repository touches no mainnet, wallets or keys. All numbers in the [demo dashboard](https://kuidsh.github.io/scf-analytics/demo/) are generated example data. The honest, requirement-by-requirement status is in [docs/RFP-COVERAGE.md](docs/RFP-COVERAGE.md).
 
 ## Contents
 
@@ -149,7 +150,7 @@ python demo/build_demo.py            # writes demo/data.json (about 1.5 minutes)
 python -m http.server 8000           # open http://localhost:8000/demo/
 ```
 
-The demo page shows four made-up projects with traffic generated through the real pipeline: time ranges up to a year, website visitors, SLO bars, protocol breakdown, CSV download, the RFP coverage table, and the architecture and tests behind every number.
+The same page is published, unchanged, at **[https://kuidsh.github.io/scf-analytics/demo/](https://kuidsh.github.io/scf-analytics/demo/)** (GitHub Pages, static, example data only). It shows four made-up projects with traffic generated through the real pipeline: time ranges up to a year, website visitors, SLO bars, protocol breakdown, CSV download, the RFP coverage table, and the architecture and tests behind every number.
 
 Run the API with a file database so project keys persist between shells (the default `:memory:` database cannot be shared):
 
